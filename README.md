@@ -70,3 +70,7 @@ The first test uses a mock HID device. The second checks that a rebuilt app sati
 
 - [nospeaker](https://github.com/os6/nospeaker) by Cody Collier informed the Force Touch implementation. [MIT notice](Source/LICENSE-nospeaker.txt)
 - [SteamHapticsSinger](https://github.com/CrazyCritic89/SteamHapticsSinger) provided the reference for the Steam Controller haptic protocol. [BSD 3-Clause notice](Source/LICENSE-SteamHapticsSinger.txt)
+
+## License
+
+Trackpad MIDI's original code is available under the [MIT License](LICENSE). Keep the copyright and license notices when redistributing it. Third-party components retain the terms linked above.

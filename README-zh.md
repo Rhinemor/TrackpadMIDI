@@ -67,3 +67,7 @@ open "Trackpad MIDI.app"
 Steam 手柄震动协议参考 [SteamHapticsSinger](https://github.com/CrazyCritic89/SteamHapticsSinger)，详见 [BSD 3-Clause 许可声明](Source/LICENSE-SteamHapticsSinger.txt)。
 
 触控板接口的实现参考 [Cody Collier 的 nospeaker](https://github.com/os6/nospeaker/blob/main/nospeaker.swift)。其 MIT 许可随源码和应用附带。MIDI 时间换算使用 [Apple AudioToolbox 的速度轨](https://developer.apple.com/documentation/audiotoolbox/musicsequencegetsecondsforbeats(_:_:_:))。
+
+## 许可证
+
+Trackpad MIDI 的自有代码采用 [MIT 许可证](LICENSE)，可在保留版权与许可声明的前提下修改和再发布。第三方部分沿用上方列出的原始许可。
