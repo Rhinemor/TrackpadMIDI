@@ -1,0 +1,32 @@
+# macOS and build products
+.DS_Store
+._*
+*.app/
+*.dmg
+*.pkg
+*.zip
+.build/
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Local code signing, credentials and configuration
+Signing/
+*.keychain*
+*.p12
+*.pfx
+*.key
+*.pem
+*.cer
+*.crt
+*.mobileprovision
+.env
+.env.*
+unlock
+
+# Keep personal MIDI files local
+*.[mM][iI][dD]
+*.[mM][iI][dD][iI]
+*.[sS][mM][fF]
+!Source/Trackpad-Demo.mid
